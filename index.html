@@ -176,4 +176,504 @@
     <div class="fixed inset-0 pointer-events-none z-0 overflow-hidden">
         <div class="absolute -top-24 -left-24 w-80 h-80 rounded-full bg-[#ff758c]/25 blur-3xl animate-pulse-slow"></div>
         <div class="absolute top-1/3 -right-24 w-80 h-80 rounded-full bg-[#ff7eb3]/20 blur-3xl animate-pulse-slow" style="animation-delay: 1.5s;"></div>
-        <div class="absolute bottom-10 left-1
+        <div class="absolute bottom-10 left-10 w-72 h-72 rounded-full bg-rose-400/20 blur-3xl animate-pulse-slow" style="animation-delay: 3s;"></div>
+    </div>
+
+    <!-- Основний контейнер (Mobile-first, оптимізований під iPhone) -->
+    <main class="relative z-10 max-w-md mx-auto px-5 pb-20">
+
+        <!-- 1. HERO ЕКРАН -->
+        <section id="hero" class="min-h-[100svh] flex flex-col items-center justify-center text-center py-12 relative">
+            <div class="mb-6 inline-flex items-center gap-2 px-4 py-1.5 rounded-full glass text-xs tracking-[0.2em] uppercase text-gold-200/90">
+                <span>для найкращої дівчини</span>
+            </div>
+
+            <h1 class="font-serif text-4xl sm:text-5xl font-semibold leading-[1.15] mb-5 text-gold-gradient drop-shadow-sm">
+                З Новим 2027 роком,<br>
+                <span class="italic">Алісо</span>
+            </h1>
+
+            <p class="text-sm sm:text-base font-light text-stone-200/85 max-w-xs leading-relaxed mb-10">
+                Я зробив цю маленьку сторінку спеціально для тебе, щоб зберегти наше тепло й почати цей рік з посмішки.
+            </p>
+
+            <!-- Клікабельне серце з плавною анімацією -->
+            <a href="#moments"
+                aria-label="Перейти до наших моментів"
+                class="heart-btn w-16 h-16 rounded-full glass flex items-center justify-center mb-12 cursor-pointer active:scale-95 transition-opacity hover:opacity-90">
+                <span class="text-2xl select-none">🤍</span>
+            </a>
+
+            <!-- Анімована підказка скролу -->
+            <a href="#moments" class="absolute bottom-8 flex flex-col items-center gap-2 text-gold-200/80 hover:text-gold-200 transition group">
+                <span class="text-xs tracking-[0.18em] uppercase font-medium">Гортай вниз</span>
+                <span class="text-xl animate-bounce-soft">↓</span>
+            </a>
+        </section>
+
+        <!-- 2. НАШІ МОМЕНТИ (ФОТОГАЛЕРЕЯ POLAROID) -->
+        <section id="moments" class="py-16 reveal">
+            <div class="text-center mb-10">
+                <p class="text-xs tracking-[0.22em] uppercase text-gold-300/80 mb-2">Спогади, які гріють</p>
+                <h2 class="font-serif text-3xl sm:text-4xl font-semibold text-stone-100">Наші моменти</h2>
+                <div class="w-12 h-px bg-gradient-to-r from-transparent via-gold-300/60 to-transparent mx-auto mt-3"></div>
+            </div>
+
+            <div class="flex flex-col gap-9 items-center">
+                <!-- Фото 1 -->
+                <div class="polaroid w-full max-w-[300px] p-3 pb-5 rounded-md transform -rotate-2">
+                    <div class="w-full aspect-[4/4.3] rounded-sm overflow-hidden bg-rose-950/30 relative">
+                        <img src="1.jpg"
+                             alt="Той самий день"
+                             onerror="this.onerror=null; this.src='https://placehold.co/600x645/4a122c/ffe4ec?text=Фото+1+(1.jpg)';"
+                             class="w-full h-full object-cover object-center">
+                    </div>
+                    <div class="pt-4 text-center">
+                        <p class="font-serif italic text-xl font-semibold text-[#2b141e] leading-tight">Той самий день</p>
+                        <p class="text-xs text-[#6e3b50] mt-1">перший день початку наших відносин</p>
+                    </div>
+                </div>
+
+                <!-- Фото 2 -->
+                <div class="polaroid w-full max-w-[300px] p-3 pb-5 rounded-md transform rotate-2">
+                    <div class="w-full aspect-[4/4.3] rounded-sm overflow-hidden bg-rose-950/30 relative">
+                        <img src="2.jpg"
+                             alt="Моменти, які гріють"
+                             onerror="this.onerror=null; this.src='https://placehold.co/600x645/5c1a38/ffe4ec?text=Фото+2+(2.jpg)';"
+                             class="w-full h-full object-cover object-center">
+                    </div>
+                    <div class="pt-4 text-center">
+                        <p class="font-serif italic text-xl font-semibold text-[#2b141e] leading-tight">Моменти, які гріють ☕</p>
+                    </div>
+                </div>
+
+                <!-- Фото 3 -->
+                <div class="polaroid w-full max-w-[300px] p-3 pb-5 rounded-md transform -rotate-2">
+                    <div class="w-full aspect-[4/4.3] rounded-sm overflow-hidden bg-rose-950/30 relative">
+                        <img src="3.jpg"
+                             alt="Моя улюблена посмішка"
+                             onerror="this.onerror=null; this.src='https://placehold.co/600x645/6e1e42/ffe4ec?text=Фото+3+(3.jpg)';"
+                             class="w-full h-full object-cover object-top">
+                    </div>
+                    <div class="pt-4 text-center">
+                        <p class="font-serif italic text-xl font-semibold text-[#2b141e] leading-tight">Моя улюблена посмішка</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- 3. МОЇ ПОБАЖАННЯ ТОБІ -->
+        <section id="wishes" class="py-16 reveal">
+            <div class="text-center mb-10">
+                <p class="text-xs tracking-[0.22em] uppercase text-gold-300/80 mb-2">Від усього серця</p>
+                <h2 class="font-serif text-3xl sm:text-4xl font-semibold text-stone-100">Мої побажання тобі</h2>
+                <div class="w-12 h-px bg-gradient-to-r from-transparent via-gold-300/60 to-transparent mx-auto mt-3"></div>
+            </div>
+
+            <div class="glass rounded-3xl p-6 sm:p-7 relative overflow-hidden">
+                <div class="absolute top-3 right-4 text-gold-300/20 font-serif text-6xl leading-none select-none">”</div>
+                <div class="space-y-4 text-sm sm:text-[15px] leading-relaxed text-stone-200/90 font-light">
+                    <p class="font-serif italic text-xl text-gold-200">
+                        Моя люба Алісо,
+                    </p>
+                    <p>
+                        Нехай 2027 рік буде до тебе неймовірно ніжним, спокійним і світлим. Я хочу, щоб у твоєму житті завжди було місце для затишних ранків, теплих обіймів і маленьких радощів, від яких світяться очі.
+                    </p>
+                    <p>
+                        Нехай усі твої мрії - і найсміливіші, і найпотаємніші - легко знаходять шлях до здійснення. А ще бажаю тобі багато захопливих книг, які не захочеться відкладати навіть пізно вночі.
+                    </p>
+                    <p>
+                        Дякую тобі за кожну усмішку, за твій голос і за те, що ти просто є поруч. Я дуже ціную кожну нашу мить і хочу, щоб попереду в нас їх було безліч.
+                    </p>
+                    <p class="pt-2 text-right font-serif italic text-lg text-gold-200">
+                        Завжди твій Вадим
+                    </p>
+                </div>
+            </div>
+        </section>
+
+        <!-- 4. МАЛЕНЬКИЙ ТЕСТ (ІНТЕРАКТИВНИЙ КВІЗ) -->
+        <section id="quiz" class="py-16 reveal">
+            <div class="text-center mb-8">
+                <p class="text-xs tracking-[0.22em] uppercase text-gold-300/80 mb-2">Перш ніж відкрити подарунок</p>
+                <h2 class="font-serif text-3xl sm:text-4xl font-semibold text-stone-100">Маленький тест</h2>
+                <div class="w-12 h-px bg-gradient-to-r from-transparent via-gold-300/60 to-transparent mx-auto mt-3"></div>
+            </div>
+
+            <div class="glass rounded-3xl p-6 sm:p-7">
+                <!-- Прогрес-бар -->
+                <div class="mb-6">
+                    <div class="flex justify-between text-[11px] uppercase tracking-wider text-gold-200/80 mb-2">
+                        <span id="quiz-step-label">Питання 1 з 3</span>
+                        <span id="quiz-percent">33%</span>
+                    </div>
+                    <div class="w-full h-1.5 bg-white/10 rounded-full overflow-hidden">
+                        <div id="quiz-progress" class="h-full bg-gradient-to-r from-gold-400 to-gold-200 rounded-full transition-all duration-500" style="width: 33%;"></div>
+                    </div>
+                </div>
+
+                <!-- Контент питання -->
+                <div id="quiz-content">
+                    <h3 id="quiz-question" class="font-serif text-2xl font-medium text-stone-100 leading-snug mb-6 text-center">
+                        <!-- Завантажується з JS -->
+                    </h3>
+
+                    <div id="quiz-options" class="space-y-3">
+                        <!-- Варіанти відповідей -->
+                    </div>
+
+                    <!-- Реакція / комплімент -->
+                    <div id="quiz-feedback" class="hidden mt-6 p-4 rounded-2xl bg-gold-400/10 border border-gold-300/30 text-center">
+                        <p id="quiz-feedback-text" class="text-sm text-gold-200 font-light leading-relaxed mb-4"></p>
+                        <button id="quiz-next-btn" class="w-full py-3 rounded-xl bg-gradient-to-r from-gold-400 to-gold-300 text-night-900 font-semibold text-sm shadow-lg active:scale-[0.98] transition">
+                            Далі →
+                        </button>
+                    </div>
+                </div>
+
+                <!-- Фінал тесту (кнопка-сюрприз) -->
+                <div id="quiz-done" class="hidden text-center py-4">
+                    <div class="text-4xl mb-3 animate-bounce-soft">🎁</div>
+                    <h3 class="font-serif text-2xl text-gold-200 mb-2">Ти впоралась ідеально!</h3>
+                    <p class="text-sm text-stone-200/80 mb-6 font-light">
+                        Звісно, у цьому тесті не могло бути неправильних відповідей. Тепер час для твого сюрпризу ✨
+                    </p>
+                    <button id="open-gift-btn" class="w-full py-4 px-6 rounded-2xl bg-gradient-to-r from-gold-500 via-gold-300 to-gold-400 text-night-900 font-semibold text-sm tracking-wide shadow-[0_10px_30px_rgba(229,184,83,0.35)] hover:brightness-105 active:scale-[0.98] transition">
+                        Відкрити твій подарунок 🎁
+                    </button>
+                </div>
+            </div>
+        </section>
+
+        <!-- 5. ФІНАЛ — СЕРТИФІКАТ У КНИГАРНЮ -->
+        <section id="gift" class="hidden py-10">
+            <div class="certificate-card rounded-3xl p-6 sm:p-8 text-center relative overflow-hidden">
+                <!-- Кутові декоративні лінії -->
+                <div class="absolute top-3 left-3 w-6 h-6 border-t border-l border-gold-300/60 rounded-tl-lg"></div>
+                <div class="absolute top-3 right-3 w-6 h-6 border-t border-r border-gold-300/60 rounded-tr-lg"></div>
+                <div class="absolute bottom-3 left-3 w-6 h-6 border-b border-l border-gold-300/60 rounded-bl-lg"></div>
+                <div class="absolute bottom-3 right-3 w-6 h-6 border-b border-r border-gold-300/60 rounded-br-lg"></div>
+
+                <div class="inline-flex items-center justify-center w-14 h-14 rounded-full bg-gold-300/15 border border-gold-300/30 mb-4 text-2xl">
+                    📚
+                </div>
+
+                <p class="text-[11px] uppercase tracking-[0.25em] text-gold-300/80 mb-1">Подарунковий</p>
+                <h2 class="font-serif text-3xl sm:text-4xl font-semibold text-gold-gradient mb-3">
+                    Сертифікат у книгарню Readeat
+                </h2>
+
+                <div class="my-5 py-3 border-y border-gold-300/20">
+                    <span id="cert-amount" class="font-serif text-4xl sm:text-5xl font-bold text-stone-100 tracking-wide">
+                        1 000 грн
+                    </span>
+                </div>
+
+                <p class="text-xs text-stone-300/80 mb-3">Твій особистий код:</p>
+
+                <div class="flex flex-col gap-3 items-center">
+                    <div id="cert-code" class="w-full py-3.5 px-4 rounded-xl bg-black/40 border border-gold-300/40 font-mono text-base sm:text-lg tracking-widest text-gold-200 select-all">
+                        3055944750587
+                    </div>
+
+                    <button id="copy-code-btn" class="w-full py-3 rounded-xl glass hover:bg-gold-300/20 text-gold-200 text-sm font-medium flex items-center justify-center gap-2 active:scale-[0.98] transition">
+                        <svg id="copy-icon" class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+                            <path stroke-linecap="round" stroke-linejoin="round" d="M8 16H6a2 2 0 01-2-2V6a2 2 0 012-2h8a2 2 0 012 2v2m-6 12h8a2 2 0 002-2v-8a2 2 0 00-2-2h-8a2 2 0 00-2 2v8a2 2 0 002 2z" />
+                        </svg>
+                        <span id="copy-btn-text">Скопіювати код</span>
+                    </button>
+                </div>
+
+                <p class="mt-7 text-xs sm:text-sm font-light italic text-stone-300/85">
+                    «Щоб у 2027 році було ще більше класних історій ✨»
+                </p>
+            </div>
+
+            <p class="text-center text-xs text-stone-400/70 mt-10">
+                Зроблено з любов'ю спеціально для тебе • 2027
+            </p>
+        </section>
+
+    </main>
+
+    <script>
+        /* =========================================================
+           ЗМІНИ КОД СЕРТИФІКАТА ТУТ 👇
+        ========================================================= */
+        const CERTIFICATE_CODE = "3055944750587";
+
+        // Підставляємо код у сертифікат
+        document.getElementById('cert-code').textContent = CERTIFICATE_CODE;
+
+        /* =========================================================
+           1. ІНТЕРАКТИВНИЙ КВІЗ
+        ========================================================= */
+        const QUIZ_QUESTIONS = [
+            {
+                q: 'Наскільки сильно я тебе люблю?',
+                options: [
+                    'Дуже сильно 🤍',
+                    'Більше, ніж зірок на небі ✨',
+                    'Нескінченно + ще трошки ♾️'
+                ],
+                reply: 'І це все одно менше, ніж насправді. З кожним днем я люблю тебе ще сильніше 🤍'
+            },
+            {
+                q: 'Що в тобі найчарівніше?',
+                options: [
+                    'Твоя усмішка 😊',
+                    'Твій сміх і погляд ✨',
+                    'Усе в тобі без винятку 💫'
+                ],
+                reply: 'Правильна відповідь — ти вся неймовірна. Від тебе просто неможливо відвести погляд.'
+            },
+            {
+                q: 'Що найкраще затишного вечора?',
+                options: [
+                    'Обійми і фільм 🎬',
+                    'Смачна їжа і затишна кухня 🍳',
+                    'Усе це разом зі мною 🫶'
+                ],
+                reply: 'З тобою будь-який вечір стає найтеплішим у світі. І, до речі, для книг я дещо підготував…'
+            }
+        ];
+
+        let currentStep = 0;
+
+        function renderQuizStep() {
+            const total = QUIZ_QUESTIONS.length;
+            const item = QUIZ_QUESTIONS[currentStep];
+            const percent = Math.round(((currentStep + 1) / total) * 100);
+
+            document.getElementById('quiz-step-label').textContent = `Питання ${currentStep + 1} з ${total}`;
+            document.getElementById('quiz-percent').textContent = `${percent}%`;
+            document.getElementById('quiz-progress').style.width = `${percent}%`;
+            document.getElementById('quiz-question').textContent = item.q;
+
+            const optionsEl = document.getElementById('quiz-options');
+            const feedbackEl = document.getElementById('quiz-feedback');
+            feedbackEl.classList.add('hidden');
+            optionsEl.innerHTML = '';
+
+            item.options.forEach(opt => {
+                const btn = document.createElement('button');
+                btn.className = 'w-full py-3.5 px-4 rounded-2xl glass hover:bg-gold-300/15 hover:border-gold-300/40 text-left text-sm text-stone-100 transition active:scale-[0.98] flex items-center justify-between';
+                btn.innerHTML = `<span>${opt}</span><span class="text-gold-300/50 text-xs">○</span>`;
+                btn.addEventListener('click', () => handleAnswer(btn, item.reply));
+                optionsEl.appendChild(btn);
+            });
+        }
+
+        function handleAnswer(selectedBtn, replyText) {
+            const allBtns = document.querySelectorAll('#quiz-options button');
+            allBtns.forEach(b => {
+                b.disabled = true;
+                b.classList.add('opacity-60');
+            });
+            selectedBtn.classList.remove('opacity-60');
+            selectedBtn.classList.add('border-gold-300', 'bg-gold-300/20');
+            selectedBtn.querySelector('span:last-child').textContent = '✦';
+
+            const feedbackEl = document.getElementById('quiz-feedback');
+            document.getElementById('quiz-feedback-text').textContent = replyText;
+            feedbackEl.classList.remove('hidden');
+
+            const nextBtn = document.getElementById('quiz-next-btn');
+            nextBtn.textContent = currentStep === QUIZ_QUESTIONS.length - 1 ? 'Завершити ✨' : 'Далі →';
+        }
+
+        document.getElementById('quiz-next-btn').addEventListener('click', () => {
+            if (currentStep < QUIZ_QUESTIONS.length - 1) {
+                currentStep++;
+                renderQuizStep();
+            } else {
+                document.getElementById('quiz-content').classList.add('hidden');
+                document.getElementById('quiz-done').classList.remove('hidden');
+            }
+        });
+
+        /* =========================================================
+           2. ВІДКРИТТЯ ПОДАРУНКА + КОНФЕТТІ / СЕРДЕЧКА
+        ========================================================= */
+        document.getElementById('open-gift-btn').addEventListener('click', () => {
+            const giftSection = document.getElementById('gift');
+            giftSection.classList.remove('hidden');
+            launchConfetti();
+            setTimeout(() => {
+                giftSection.scrollIntoView({ behavior: 'smooth', block: 'center' });
+            }, 120);
+        });
+
+        // Копіювання коду сертифіката (з фолбеком через execCommand)
+        document.getElementById('copy-code-btn').addEventListener('click', () => {
+            const code = document.getElementById('cert-code').textContent.trim();
+            const textSpan = document.getElementById('copy-btn-text');
+
+            const tempInput = document.createElement('textarea');
+            tempInput.value = code;
+            document.body.appendChild(tempInput);
+            tempInput.select();
+            try {
+                document.execCommand('copy');
+                textSpan.textContent = 'Скопійовано! ✨';
+            } catch (e) {
+                textSpan.textContent = 'Код виділено';
+            }
+            document.body.removeChild(tempInput);
+
+            setTimeout(() => {
+                textSpan.textContent = 'Скопіювати код';
+            }, 2500);
+        });
+
+        /* =========================================================
+           3. ПОЯВА СЕКЦІЙ ПРИ СКРОЛІ
+        ========================================================= */
+        const observer = new IntersectionObserver((entries) => {
+            entries.forEach(entry => {
+                if (entry.isIntersecting) {
+                    entry.target.classList.add('visible');
+                }
+            });
+        }, { threshold: 0.12 });
+
+        document.querySelectorAll('.reveal').forEach(el => observer.observe(el));
+
+        /* =========================================================
+           4. ФОНОВИЙ СНІГОПАД (СТАБІЛЬНА ШВИДКІСТЬ НА IPHONE)
+        ========================================================= */
+        const bgCanvas = document.getElementById('bg-canvas');
+        const bgCtx = bgCanvas.getContext('2d');
+        let snowflakes = [];
+        let lastBgTime = performance.now();
+
+        function initSnow() {
+            bgCanvas.width = window.innerWidth;
+            bgCanvas.height = window.innerHeight;
+            const count = Math.min(70, Math.floor((bgCanvas.width * bgCanvas.height) / 14000));
+            snowflakes = Array.from({ length: count }, () => ({
+                x: Math.random() * bgCanvas.width,
+                y: Math.random() * bgCanvas.height,
+                r: Math.random() * 2.2 + 0.6,
+                // Швидкість у пікселях ЗА СЕКУНДУ
+                speedY: Math.random() * 35 + 18,
+                speedX: (Math.random() - 0.5) * 18,
+                opacity: Math.random() * 0.55 + 0.2,
+                gold: Math.random() > 0.72,
+                twinkle: Math.random() * Math.PI * 2,
+                twinkleSpeed: Math.random() * 1.2 + 0.6
+            }));
+        }
+
+        function resizeBg() {
+            // Оновлюємо лише розміри канвасу, не перестворюючи сніжинки
+            const newW = window.innerWidth;
+            const newH = window.innerHeight;
+            if (Math.abs(newW - bgCanvas.width) > 0 || Math.abs(newH - bgCanvas.height) > 0) {
+                bgCanvas.width = newW;
+                bgCanvas.height = newH;
+            }
+        }
+
+        function animateBg(now) {
+            // deltaTime у секундах (обмежений, щоб сніг не стрибав при поверненні у вкладку)
+            const dt = Math.min((now - lastBgTime) / 1000, 0.05);
+            lastBgTime = now;
+
+            bgCtx.clearRect(0, 0, bgCanvas.width, bgCanvas.height);
+            for (const s of snowflakes) {
+                s.y += s.speedY * dt;
+                s.x += (s.speedX + Math.sin(s.twinkle) * 9) * dt;
+                s.twinkle += s.twinkleSpeed * dt;
+
+                if (s.y > bgCanvas.height + 5) {
+                    s.y = -5;
+                    s.x = Math.random() * bgCanvas.width;
+                }
+                if (s.x > bgCanvas.width + 5) s.x = -5;
+                if (s.x < -5) s.x = bgCanvas.width + 5;
+
+                const alpha = s.opacity * (0.65 + 0.35 * Math.sin(s.twinkle));
+                bgCtx.beginPath();
+                bgCtx.arc(s.x, s.y, s.r, 0, Math.PI * 2);
+                bgCtx.fillStyle = s.gold
+                    ? `rgba(247, 229, 183, ${alpha})`
+                    : `rgba(255, 255, 255, ${alpha})`;
+                bgCtx.fill();
+            }
+            requestAnimationFrame(animateBg);
+        }
+
+        /* =========================================================
+           5. СВЯТКОВІ КОНФЕТТІ ТА СЕРДЕЧКА
+        ========================================================= */
+        const confCanvas = document.getElementById('confetti-canvas');
+        const confCtx = confCanvas.getContext('2d');
+        let particles = [];
+        let confRunning = false;
+
+        function launchConfetti() {
+            confCanvas.width = window.innerWidth;
+            confCanvas.height = window.innerHeight;
+            const colors = ['#f7e5b7', '#e5b853', '#ffffff', '#f472b6', '#fda4af'];
+            particles = Array.from({ length: 90 }, () => ({
+                x: confCanvas.width / 2 + (Math.random() - 0.5) * 80,
+                y: confCanvas.height * 0.55,
+                vx: (Math.random() - 0.5) * 11,
+                vy: -(Math.random() * 11 + 5),
+                size: Math.random() * 8 + 4,
+                color: colors[Math.floor(Math.random() * colors.length)],
+                rotation: Math.random() * 360,
+                vr: (Math.random() - 0.5) * 10,
+                life: 1,
+                isHeart: Math.random() > 0.65
+            }));
+
+            if (!confRunning) {
+                confRunning = true;
+                animateConfetti();
+            }
+        }
+
+        function animateConfetti() {
+            confCtx.clearRect(0, 0, confCanvas.width, confCanvas.height);
+            particles = particles.filter(p => p.life > 0);
+            for (const p of particles) {
+                p.x += p.vx;
+                p.y += p.vy;
+                p.vy += 0.25;
+                p.rotation += p.vr;
+                p.life -= 0.009;
+
+                confCtx.save();
+                confCtx.translate(p.x, p.y);
+                confCtx.rotate((p.rotation * Math.PI) / 180);
+                confCtx.globalAlpha = Math.max(0, p.life);
+                confCtx.fillStyle = p.color;
+
+                if (p.isHeart) {
+                    confCtx.font = `${p.size * 2}px serif`;
+                    confCtx.fillText('🤍', -p.size / 2, p.size / 2);
+                } else {
+                    confCtx.fillRect(-p.size / 2, -p.size / 4, p.size, p.size / 2);
+                }
+                confCtx.restore();
+            }
+            if (particles.length > 0) {
+                requestAnimationFrame(animateConfetti);
+            } else {
+                confRunning = false;
+            }
+        }
+
+        window.addEventListener('resize', resizeBg);
+
+        window.addEventListener('DOMContentLoaded', () => {
+            renderQuizStep();
+            initSnow();
+            lastBgTime = performance.now();
+            requestAnimationFrame(animateBg);
+        });
+    </script>
+</body>
+</html>
